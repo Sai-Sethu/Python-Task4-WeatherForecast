@@ -1,232 +1,152 @@
-# 🌦️ Weather Forecast Pro
+# 🌦️ Professional Weather Forecast
 
-A modern desktop weather forecasting application developed in **Python** as part of my **OASIS INFOBYTE Python Development Internship – Task 4**.
+A feature-rich desktop **Weather Forecast application** built using Python, CustomTkinter, and the OpenWeatherMap API. The application provides real-time weather information, a 5-day forecast, favorite cities, recent searches, weather metrics, and Day/Night themes through a modern graphical interface.
 
-Weather Forecast Pro retrieves real-time weather information using the **OpenWeatherMap API** and presents it through a clean, colorful and responsive dashboard built with **CustomTkinter**.
-
-The application provides current weather conditions, detailed weather metrics, a 5-day forecast, favorite cities, recent searches and Day/Night themes.
+This project was developed as **Task 4 of my Python Development Internship at OASIS INFOBYTE**.
 
 ---
 
-## 📌 Internship Details
+## 📌 Project Overview
 
-| Category | Details |
-|---|---|
-| Organization | OASIS INFOBYTE |
-| Internship | Python Development Internship |
-| Task | Task 4 – Weather Forecast Application |
-| Programming Language | Python |
-| GUI Framework | CustomTkinter |
-| Weather API | OpenWeatherMap |
-| Version Control | Git & GitHub |
+Weather Forecast Pro is designed to provide real-time weather information in a simple and visually appealing dashboard.
+
+The application connects to the **OpenWeatherMap API** to retrieve weather data and presents important information such as temperature, humidity, wind speed, pressure, visibility, sunrise, sunset, air quality status, and a 5-day forecast.
+
+It also includes favorite city management, recent search history, weather refresh functionality, and Day/Night themes.
 
 ---
 
 ## ✨ Features
 
-### 🌡️ Current Weather
-
-- Search weather information by city
-- Current temperature
-- Weather condition
-- Feels-like temperature
-- Minimum and maximum temperature
-- Dynamic weather icons
-
-### 🌤️ Detailed Weather Information
-
-The dashboard displays:
-
-- 🌅 Sunrise
-- 🌇 Sunset
-- 💧 Humidity
-- 💨 Wind speed
-- 🟠 Atmospheric pressure
+- 🌡️ Real-Time Weather Information
+- 🌍 Search Weather by City
+- 📅 5-Day Weather Forecast
+- 💧 Humidity Information
+- 💨 Wind Speed
+- 🟠 Atmospheric Pressure
 - 👁️ Visibility
-
-### 📅 5-Day Weather Forecast
-
-The application provides a compact 5-day forecast containing:
-
-- Day and date
-- Weather condition
-- Weather icon
-- Maximum temperature
-- Minimum temperature
-- Humidity
-- Wind speed
-- Rainfall information
-
-### ⭐ Favorite Cities
-
-Frequently used cities can be added to the favorites section for quick access.
-
-### 🕘 Recent Searches
-
-Previously searched locations are automatically displayed in the recent searches section.
-
-### 🌙 Day & Night Mode
-
-The dashboard supports two visual themes:
-
+- 🌅 Sunrise & Sunset
+- 🟢 AQI / Weather Status
+- ⭐ Favorite Cities
+- 🕘 Recent Search History
+- 🔄 Refresh Weather Data
 - ☀️ Day Mode
 - 🌙 Night Mode
-
-### 🔄 Refresh
-
-Weather information can be refreshed without restarting the application.
-
-### 🌎 Multiple Locations
-
-Users can search for weather information for cities around the world.
-
-### 🟢 AQI & Weather Advice
-
-The dashboard provides an air-quality/weather status section along with simple weather-related recommendations.
+- 🎨 Modern CustomTkinter GUI
+- 🌐 OpenWeatherMap API Integration
 
 ---
 
-# 🖥️ Screenshots
+## 🛠 Technologies Used
 
-## ☀️ Day Mode Dashboard
-
-![Day Mode Dashboard](screenshots/day-mode-dashboard.png)
-
-The Day Mode dashboard provides a bright, colorful interface containing the search bar, weather metrics, current conditions, AQI information and 5-day forecast.
-
----
-
-## 🌙 Night Mode Dashboard
-
-![Night Mode Dashboard](screenshots/night-mode-dashboard.png)
-
-Night Mode provides a darker interface while maintaining the same weather information and functionality.
+- Python 3
+- CustomTkinter
+- OpenWeatherMap API
+- python-dotenv
+- JSON
+- Git
+- GitHub
 
 ---
 
-## 🌅 Weather Metrics
-
-![Weather Metrics](screenshots/weather-metrics.png)
-
-The weather metrics section displays sunrise, sunset, atmospheric pressure and visibility information.
-
----
-
-## 📅 5-Day Forecast
-
-![5-Day Forecast](screenshots/five-day-forecast.png)
-
-The forecast section presents weather conditions and important forecast information for the next five days in a compact dashboard layout.
-
----
-
-## 🧭 Sidebar Navigation
-
-![Sidebar Navigation](screenshots/sidebar-navigation.png)
-
-The sidebar provides quick navigation, favorite cities, recent searches, history management and application status.
-
----
-
-## 🟢 AQI & Weather Alert
-
-![AQI Weather Alert](screenshots/aqi-weather-alert.png)
-
-The AQI/status section provides a quick overview of air quality and weather-related recommendations.
-
----
-
-# 🛠️ Technologies Used
-
-- **Python**
-- **CustomTkinter**
-- **OpenWeatherMap API**
-- **JSON**
-- **python-dotenv**
-- **Git**
-- **GitHub**
-- **Visual Studio Code**
-
----
-
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```text
-Python-Task4-WeatherApp/
+Python-Task4-WeatherForecast/
+│
+├── assets/
+│   └── weather
+│
+├── screenshots/
+│   ├── day-mode-dashboard.png
+│   ├── night-mode-dashboard.png
+│   ├── aqi-weather-alert.png
+│   ├── sidebar-navigation.png
+│   ├── five-day-forecast.png
+│   └── weather-metrics.png
 │
 ├── main.py
 ├── ui.py
 ├── weather_api.py
 ├── history.py
 ├── config.py
+├── utils.py
 ├── requirements.txt
-│
-├── .env.example
-├── .gitignore
 ├── README.md
-│
-└── screenshots/
-    ├── day-mode-dashboard.png
-    ├── night-mode-dashboard.png
-    ├── aqi-weather-alert.png
-    ├── sidebar-navigation.png
-    ├── five-day-forecast.png
-    └── weather-metrics.png
+└── .gitignore
 ```
 
 ---
 
-# 🔑 API Configuration
+## 📸 Application Screenshots
 
-This project uses the **OpenWeatherMap API** to retrieve weather information.
+### ☀️ Day Mode Dashboard
 
-Create a `.env` file in the project root:
+![Day Mode Dashboard](screenshots/day-mode-dashboard.png)
+
+---
+
+### 🌙 Night Mode Dashboard
+
+![Night Mode Dashboard](screenshots/night-mode-dashboard.png)
+
+---
+
+### 🌅 Weather Metrics
+
+![Weather Metrics](screenshots/weather-metrics.png)
+
+---
+
+### 📅 5-Day Forecast
+
+![5-Day Forecast](screenshots/five-day-forecast.png)
+
+---
+
+### 🧭 Sidebar Navigation
+
+![Sidebar Navigation](screenshots/sidebar-navigation.png)
+
+---
+
+### 🟢 AQI & Weather Status
+
+![AQI Weather Status](screenshots/aqi-weather-alert.png)
+
+---
+
+## 🚀 Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Sai-Sethu/Python-Task4-WeatherForecast.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd Python-Task4-WeatherForecast
+```
+
+### Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Configure the API Key
+
+Create a `.env` file in the project directory:
 
 ```env
 OPENWEATHER_API_KEY=your_api_key_here
 ```
 
-Replace `your_api_key_here` with your own API key.
+Replace `your_api_key_here` with your OpenWeatherMap API key.
 
-### ⚠️ Security
-
-The `.env` file is excluded from GitHub using `.gitignore`.
-
-**Never upload your personal API key or other sensitive credentials to GitHub.**
-
-A `.env.example` file is included to show the required environment variable format.
-
----
-
-# 🚀 Installation & Setup
-
-## 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/OIBSIP-Weather-Forecast-Pro.git
-```
-
-## 2. Open the project
-
-```bash
-cd OIBSIP-Weather-Forecast-Pro
-```
-
-## 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-## 4. Configure the API key
-
-Create a `.env` file:
-
-```env
-OPENWEATHER_API_KEY=your_api_key_here
-```
-
-## 5. Run the application
+### Run the application
 
 ```bash
 python main.py
@@ -234,79 +154,54 @@ python main.py
 
 ---
 
-# 🎯 Internship Learning Outcomes
+## 🔐 API Key Security
 
-Developing this project as part of the OASIS INFOBYTE Python Internship helped me gain practical experience in:
+The OpenWeatherMap API key is stored in a `.env` file and is excluded from version control using `.gitignore`.
 
-- Python application development
-- GUI development with CustomTkinter
-- Working with REST APIs
-- Processing JSON API responses
-- Environment variable management
-- File handling
-- Search history management
-- Event-driven programming
-- Error handling
-- Dynamic UI updates
-- Designing a complete desktop application
-- Git version control
-- GitHub repository management
+The actual API key is **not included in this repository**.
+
+A `.env.example` file can be used to show the required environment variable format.
 
 ---
 
-# 💡 Project Highlights
+## 🎯 Learning Outcomes
 
-This project combines **Python programming, API integration and GUI development** into a complete desktop weather application.
+This project helped me strengthen my understanding of:
 
-The dashboard was designed with an emphasis on:
-
-- Clean information hierarchy
-- Easy navigation
-- Compact dashboard layout
-- Color-coded weather metrics
-- Readable weather information
-- Day/Night themes
-- Favorite city management
-- Search history
-- Real-time API data
-
----
-
-# 🔮 Future Enhancements
-
-Possible future improvements include:
-
-- 📍 Automatic current-location detection
-- ⏱️ Hourly weather forecast
-- 📈 Temperature and weather charts
-- 🌬️ Detailed air-quality information
-- 🗺️ Interactive weather maps
-- 🔔 Severe weather notifications
-- 🌐 Multi-language support
-- 📱 Mobile version
+- Python Programming
+- CustomTkinter GUI Development
+- REST API Integration
+- JSON Data Handling
+- Environment Variable Management
+- File Handling
+- Search History Management
+- Dynamic GUI Updates
+- Error Handling
+- Git & GitHub Version Control
+- Building a complete Python desktop application
 
 ---
 
-# 👩‍💻 Internship Project
+## 🏢 Internship
 
-**Developed by:** Saisethu Kambalapelli
+### OASIS INFOBYTE – Python Development Internship
 
-**Program:** Python Development Internship
+This project was developed as **Task 4** during my Python Development Internship at **OASIS INFOBYTE**.
 
-**Organization:** OASIS INFOBYTE
-
-**Project:** Weather Forecast Pro – Task 4
+The project provided practical experience in developing a real-world Python application, integrating an external API, designing a graphical interface, handling application data, and managing the project using Git and GitHub.
 
 ---
 
-# 🙏 Acknowledgement
+## 👩‍💻 Author
 
-I would like to thank **OASIS INFOBYTE** for providing the opportunity to work on practical Python development tasks as part of the internship.
+**Saisethu Kambalapelli**
 
-This project helped me apply Python programming concepts to a real-world application involving API integration, GUI development, data handling and version control.
+🎓 B.Tech CSE (Data Science)  
+🏫 Sreenidhi Institute of Science and Technology  
+💻 Python Development Intern – OASIS INFOBYTE
+
+🌐 GitHub: [Sai-Sethu](https://github.com/Sai-Sethu)
 
 ---
 
-## ⭐ If you found this project interesting
-
-Feel free to explore the repository and check out the implementation.
+⭐ If you found this project interesting, consider giving it a star!
